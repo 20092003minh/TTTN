@@ -1,0 +1,37 @@
+_id,name,price,description,image,category,stock,createdAt,__v
+689abe65841ed5625fda9c7a,iPhone 13 Pro,999,Mạnh mẽ và chuyên nghiệp với camera mới,/iphone13.jpg,Điện thoại,10,2025-08-12T04:09:09.843Z,0
+689abe65841ed5625fda9c7b,"MacBook Pro 14""",1999,Hiệu năng đột phá với chip M1 Pro,/macbook14.jpg,Laptop,30,2025-08-12T04:09:09.844Z,0
+689abe65841ed5625fda9c7c,Samsung Galaxy S22,799,"Camera 108MP, màn hình Dynamic AMOLED 2X",/s22.jpg,Điện thoại,40,2025-08-12T04:09:09.844Z,0
+689abe65841ed5625fda9c7d,AirPods Pro,249,Tai nghe không dây chống ồn chủ động,/airpodspro.jpg,Phụ kiện,100,2025-08-12T04:09:09.844Z,0
+689abe65841ed5625fda9c7e,iPad Air,599,Mạnh mẽ. Màu sắc. Đa nhiệm.,/ipadair.jpg,Tablet,25,2025-08-12T04:09:09.844Z,0
+689abe65841ed5625fda9c7f,Apple Watch Series 7,399,"Màn hình lớn hơn, thời lượng pin cả ngày",/applewatch7.jpg,Đồng hồ,60,2025-08-12T04:09:09.844Z,0
+689c6236744587f10689325a,iPhone 14 Pro Max,461,Mẫu điện thoại iPhone 14 Pro Max với hiệu năng vượt trội và thiết kế sang trọng,/images/iphone_14_pro_max.jpg,Smartphone,48,2025-08-06T16:49:02.000Z,0
+689c6236744587f10689325b,iPhone 14 Pro,467,Mẫu điện thoại iPhone 14 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/iphone_14_pro.jpg,Smartphone,44,2025-08-02T07:27:17.000Z,0
+689c6236744587f10689325c,iPhone 14,1606,Mẫu điện thoại iPhone 14 với hiệu năng vượt trội và thiết kế sang trọng,/images/iphone_14.jpg,Smartphone,18,2025-08-06T19:12:09.000Z,0
+689c6236744587f10689325d,iPhone 13 Pro Max,529,Mẫu điện thoại iPhone 13 Pro Max với hiệu năng vượt trội và thiết kế sang trọng,/images/iphone_13_pro_max.jpg,Smartphone,15,2025-08-04T09:01:35.000Z,0
+689c6236744587f10689325e,iPhone 13,876,Mẫu điện thoại iPhone 13 với hiệu năng vượt trội và thiết kế sang trọng,/images/iphone_13.jpg,Smartphone,40,2025-08-06T08:35:53.000Z,0
+689c6236744587f10689325f,Samsung Galaxy S23 Ultra,1373,Mẫu điện thoại Samsung Galaxy S23 Ultra với hiệu năng vượt trội và thiết kế sang trọng,/images/samsung_galaxy_s23_ultra.jpg,Smartphone,71,2025-08-02T06:11:08.000Z,0
+689c6236744587f106893260,Samsung Galaxy S23,1896,Mẫu điện thoại Samsung Galaxy S23 với hiệu năng vượt trội và thiết kế sang trọng,/images/samsung_galaxy_s23.jpg,Smartphone,81,2025-08-05T10:25:08.000Z,0
+689c6236744587f106893261,Samsung Galaxy Z Fold 5,470,Mẫu điện thoại Samsung Galaxy Z Fold 5 với hiệu năng vượt trội và thiết kế sang trọng,/images/samsung_galaxy_z_fold_5.jpg,Smartphone,11,2025-08-07T16:23:40.000Z,0
+689c6236744587f106893262,Samsung Galaxy Z Flip 5,1932,Mẫu điện thoại Samsung Galaxy Z Flip 5 với hiệu năng vượt trội và thiết kế sang trọng,/images/samsung_galaxy_z_flip_5.jpg,Smartphone,87,2025-08-03T12:10:57.000Z,0
+689c6236744587f106893263,Xiaomi 13 Ultra,437,Mẫu điện thoại Xiaomi 13 Ultra với hiệu năng vượt trội và thiết kế sang trọng,/images/xiaomi_13_ultra.jpg,Smartphone,71,2025-08-10T08:21:12.000Z,0
+689c6236744587f106893264,Xiaomi 13 Pro,1599,Mẫu điện thoại Xiaomi 13 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/xiaomi_13_pro.jpg,Smartphone,47,2025-08-10T00:44:56.000Z,0
+689c6236744587f106893265,Xiaomi Redmi Note 12,807,Mẫu điện thoại Xiaomi Redmi Note 12 với hiệu năng vượt trội và thiết kế sang trọng,/images/xiaomi_redmi_note_12.jpg,Smartphone,88,2025-08-07T11:05:32.000Z,0
+689c6236744587f106893266,Oppo Find X6 Pro,757,Mẫu điện thoại Oppo Find X6 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/oppo_find_x6_pro.jpg,Smartphone,85,2025-08-04T05:16:00.000Z,0
+689c6236744587f106893267,Oppo Reno 10 Pro+,973,Mẫu điện thoại Oppo Reno 10 Pro+ với hiệu năng vượt trội và thiết kế sang trọng,/images/oppo_reno_10_pro+.jpg,Smartphone,37,2025-07-31T17:01:16.000Z,0
+689c6236744587f106893268,Vivo X90 Pro+,943,Mẫu điện thoại Vivo X90 Pro+ với hiệu năng vượt trội và thiết kế sang trọng,/images/vivo_x90_pro+.jpg,Smartphone,10,2025-08-10T10:38:06.000Z,0
+689c6236744587f106893269,Vivo X80 Pro,1364,Mẫu điện thoại Vivo X80 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/vivo_x80_pro.jpg,Smartphone,89,2025-08-01T09:04:20.000Z,0
+689c6236744587f10689326a,Google Pixel 8 Pro,1765,Mẫu điện thoại Google Pixel 8 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/google_pixel_8_pro.jpg,Smartphone,5,2025-08-06T19:56:39.000Z,0
+689c6236744587f10689326b,Google Pixel 8,975,Mẫu điện thoại Google Pixel 8 với hiệu năng vượt trội và thiết kế sang trọng,/images/google_pixel_8.jpg,Smartphone,73,2025-08-01T17:27:24.000Z,0
+689c6236744587f10689326c,OnePlus 11,617,Mẫu điện thoại OnePlus 11 với hiệu năng vượt trội và thiết kế sang trọng,/images/oneplus_11.jpg,Smartphone,64,2025-08-09T06:00:39.000Z,0
+689c6236744587f10689326d,OnePlus Nord 3,594,Mẫu điện thoại OnePlus Nord 3 với hiệu năng vượt trội và thiết kế sang trọng,/images/oneplus_nord_3.jpg,Smartphone,35,2025-08-06T22:27:04.000Z,0
+689c6236744587f10689326e,Realme GT Neo 5,1296,Mẫu điện thoại Realme GT Neo 5 với hiệu năng vượt trội và thiết kế sang trọng,/images/realme_gt_neo_5.jpg,Smartphone,51,2025-08-13T16:01:25.000Z,0
+689c6236744587f10689326f,Asus ROG Phone 7,380,Mẫu điện thoại Asus ROG Phone 7 với hiệu năng vượt trội và thiết kế sang trọng,/images/asus_rog_phone_7.jpg,Smartphone,37,2025-08-04T02:51:42.000Z,0
+689c6236744587f106893270,Sony Xperia 1 V,767,Mẫu điện thoại Sony Xperia 1 V với hiệu năng vượt trội và thiết kế sang trọng,/images/sony_xperia_1_v.jpg,Smartphone,89,2025-08-05T14:04:24.000Z,0
+689c6236744587f106893271,Huawei P60 Pro,1552,Mẫu điện thoại Huawei P60 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/huawei_p60_pro.jpg,Smartphone,36,2025-08-06T13:36:11.000Z,0
+689c6236744587f106893272,Huawei Mate 50 Pro,1421,Mẫu điện thoại Huawei Mate 50 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/huawei_mate_50_pro.jpg,Smartphone,6,2025-08-05T02:38:26.000Z,0
+689c6236744587f106893273,Honor Magic 5 Pro,580,Mẫu điện thoại Honor Magic 5 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/honor_magic_5_pro.jpg,Smartphone,49,2025-08-03T17:55:05.000Z,0
+689c6236744587f106893274,Nokia X30,1403,Mẫu điện thoại Nokia X30 với hiệu năng vượt trội và thiết kế sang trọng,/images/nokia_x30.jpg,Smartphone,10,2025-08-05T21:41:53.000Z,0
+689c6236744587f106893275,Nothing Phone (2),1544,Mẫu điện thoại Nothing Phone (2) với hiệu năng vượt trội và thiết kế sang trọng,/images/nothing_phone_2.jpg,Smartphone,94,2025-08-06T10:57:43.000Z,0
+689c6236744587f106893276,Motorola Edge 40 Pro,1246,Mẫu điện thoại Motorola Edge 40 Pro với hiệu năng vượt trội và thiết kế sang trọng,/images/motorola_edge_40_pro.jpg,Smartphone,49,2025-08-03T05:29:55.000Z,0
+689c6236744587f106893277,ZTE Axon 50 Ultra,1729,Mẫu điện thoại ZTE Axon 50 Ultra với hiệu năng vượt trội và thiết kế sang trọng,/images/zte_axon_50_ultra.jpg,Smartphone,83,2025-08-10T08:25:42.000Z,0
